@@ -1,0 +1,2 @@
+# PTS_EL_G7T_24
+PTS Genap EL 2526
